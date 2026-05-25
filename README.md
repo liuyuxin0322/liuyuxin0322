@@ -1,6 +1,6 @@
 # Hi, I'm Yuxin Liu 👋
 
-🎓 天津大学智能与计算学部 计算机专业在读
+🎓 天津大学智能与计算学部 软件工程专业在读
 
 💻 热爱底层系统编程，正在深入学习计算机系统、操作系统和网络编程
 
@@ -27,7 +27,7 @@
 
 ## 📫 联系方式
 
-- Email：你的邮箱@xxx.com
+- Email：xinghan830@qq.com
 - GitHub：[github.com/liuyuxin0322](https://github.com/liuyuxin0322)
 
 ---
